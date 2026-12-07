@@ -16,9 +16,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Tap
         run: |
-          mkdir -p "$(brew --repository)/Library/Taps/everlats"
-          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/everlats/homebrew-protonurl"
-      - run: brew style everlats/protonurl
-      - run: brew install --build-from-source everlats/protonurl/protonurl
-      - run: brew test everlats/protonurl/protonurl
-      - run: brew audit --strict --online everlats/protonurl/protonurl
+          mkdir -p "$(brew --repository)/Library/Taps/protonurl"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/protonurl/homebrew-protonurl"
+      - run: brew style protonurl/protonurl
+      - run: brew install --build-from-source protonurl/protonurl/protonurl
+      - run: brew test protonurl/protonurl/protonurl
+      - run: brew audit --strict --online protonurl/protonurl/protonurl
