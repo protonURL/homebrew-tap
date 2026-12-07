@@ -3,7 +3,7 @@
 Share passwords, API keys and files through **one-time, end-to-end encrypted links** from your terminal, with the [`protonurl`](https://www.npmjs.com/package/protonurl) command-line tool.
 
 ```sh
-brew install protonurl/protonurl/protonurl
+brew install protonurl/tap/protonurl
 export PROTONURL_API_KEY=your-key   # free key: https://protonurl.com/en/free-trial.html
 
 protonurl create -f ./id_ed25519 -d 1h

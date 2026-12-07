@@ -17,8 +17,8 @@ jobs:
       - name: Tap
         run: |
           mkdir -p "$(brew --repository)/Library/Taps/protonurl"
-          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/protonurl/homebrew-protonurl"
-      - run: brew style protonurl/protonurl
-      - run: brew install --build-from-source protonurl/protonurl/protonurl
-      - run: brew test protonurl/protonurl/protonurl
-      - run: brew audit --strict --online protonurl/protonurl/protonurl
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/protonurl/homebrew-tap"
+      - run: brew style protonurl/tap
+      - run: brew install --build-from-source protonurl/tap/protonurl
+      - run: brew test protonurl/tap/protonurl
+      - run: brew audit --strict --online protonurl/tap/protonurl
